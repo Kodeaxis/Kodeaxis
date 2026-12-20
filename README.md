@@ -2,7 +2,7 @@
 
 ### Founder, KodeAxis · Web Developer · Kathmandu, Nepal
 
-I build websites and digital products for small businesses in Nepal — fast, affordable, and built to get enquiries. I also build learning tools for Nepali students through the Nepal Education Hub.
+I build websites and digital products for businesses in Nepal — fast, affordable, and built to get enquiries. I also build learning tools for Nepali students through the Nepal Education Hub.
 
 🌐 **Website:** [kodeaxis-website.kodeaxis-official.workers.dev](https://kodeaxis-website.kodeaxis-official.workers.dev/)
 💬 **WhatsApp:** [+977 9701854221](https://wa.me/9779701854221)
@@ -39,7 +39,7 @@ I build websites and digital products for small businesses in Nepal — fast, af
 
 ## Work with me
 
-Website packages for small businesses in Nepal:
+Website packages for businesses in Nepal:
 
 | Package | Starting price | Timeline |
 | --- | --- | --- |
